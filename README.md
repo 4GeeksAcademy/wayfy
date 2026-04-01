@@ -19,17 +19,10 @@
 
 ## ✨ Características Principales
 
-* **Validación Real:** Adiós a las sorpresas. Alojamientos y rutas verificados por la comunidad y expertos.
+* **Validación Real:** Adiós a las sorpresas. Alojamientos y rutas verificados por la comunidad.
 * **Centralización:** Todo lo que necesitas en un solo lugar: mapas, hoteles y consejos útiles.
 * **Enfoque en la Independencia:** Diseñado específicamente para garantizar que el usuario tenga el control total de su experiencia.
 * **Comunidad Activa:** Inteligencia colectiva al servicio de la accesibilidad universal.
-
----
-
-## 🛠️ Tecnología
-
-* **Plataforma:** Aplicación Web Full-Stack.
-* **Enfoque:** UX/UI Accesible y Diseño Universal.
 
 ---
 
